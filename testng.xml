@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Automation Suite">
+    <test name="End-to-End Tests">
+        <classes>
+            <class name="tests.LeaveApplyE2ETest"/>
+            <class name="tests.LeaveApprovalE2ETest"/>
+            <class name="tests.RecruitmentE2ETest"/>
+        </classes>
+    </test>
+</suite>
